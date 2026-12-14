@@ -1,0 +1,12 @@
+__pycache__/
+*.blend[0-9]*
+*.mp4
+*.webm
+*.wav
+*.mp3
+*.m4a
+.env*
+renders/
+.venv/
+.DS_Store
+*.log
